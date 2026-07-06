@@ -1,0 +1,1 @@
+Start as test for simple SPI communication between Arduino Nicla Voice and RPI PICO.
